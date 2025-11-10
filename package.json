@@ -1,0 +1,26 @@
+{
+  "name": "js-arraymoremethods",
+  "version": "1.0.0",
+  "description": "",
+  "main": "methods.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WhyTile/js-arrayMoreMethods.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WhyTile/js-arrayMoreMethods/issues"
+  },
+  "homepage": "https://github.com/WhyTile/js-arrayMoreMethods#readme"
+}
